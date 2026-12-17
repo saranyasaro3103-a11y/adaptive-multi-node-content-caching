@@ -1,0 +1,19 @@
+click==8.5.1
+contourpy==1.4.0
+cycler==0.12.1
+fnss==0.9.1
+fonttools==4.69.1
+icarus @ git+https://github.com/icarus-sim/icarus.git@49af6eaa4decc1bf98d1185e667041c8aa4c8805
+kiwisolver==1.5.1
+Mako==1.4.3
+MarkupSafe==3.0.4
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+scipy==1.18.1
+setuptools==84.2.1
+tzdata==2026.6
